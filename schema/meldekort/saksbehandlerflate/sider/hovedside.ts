@@ -126,6 +126,46 @@ export const meldekortHovedside = defineType({
           validation: (Rule) => Rule.required(),
         }),
         defineField({
+          name: 'korrigertMeldekort',
+          title: 'Korrigert meldekort uten svar på arbeidssøkerregistrering',
+          type: 'string',
+          description:
+            'F.eks. "Dette meldekortet er en korrigering og har derfor ikke svar på spørsmål om arbeidssøkerregistrering."',
+          validation: (Rule) => Rule.required(),
+        }),
+        defineField({
+          name: 'etterregistrertMeldekort',
+          title: 'Etterregistrert meldekort uten svar på arbeidssøkerregistrering',
+          type: 'string',
+          description:
+            'F.eks. "Dette meldekortet er typen Etterregistrert og har derfor ikke svar på spørsmål om arbeidssøkerregistrering."',
+          validation: (Rule) => Rule.required(),
+        }),
+        defineField({
+          name: 'ikkeIDagpengesystemet',
+          title: 'Bruker var ikke i dagpengesystemet',
+          type: 'string',
+          description:
+            'F.eks. "På innsendingstidspunktet var ikke bruker i dagpengesystemet, og kunne derfor ikke svare på spørsmålet om arbeidssøkerregistrering."',
+          validation: (Rule) => Rule.required(),
+        }),
+        defineField({
+          name: 'periodeIFortid',
+          title: 'For sent innsendt til å svare på arbeidssøkerregistrering',
+          type: 'string',
+          description:
+            'F.eks. "Bruker sendte meldekortet for sent til å kunne svare på spørsmålet om arbeidssøkerregistrering."',
+          validation: (Rule) => Rule.required(),
+        }),
+        defineField({
+          name: 'migrertFraArena',
+          title: 'Meldekort sendt inn til Arena uten svar på arbeidssøkerregistrering',
+          type: 'string',
+          description:
+            'F.eks. "Dette meldekortet er sendt inn til Arena og har derfor ikke svar på spørsmål om arbeidssøkerregistrering."',
+          validation: (Rule) => Rule.required(),
+        }),
+        defineField({
           name: 'infoLabels',
           title: 'Labels for informasjonsfelt',
           type: 'object',
