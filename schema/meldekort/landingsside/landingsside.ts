@@ -74,6 +74,14 @@ export const meldekortLandingsside = defineType({
             'Navn på ytelsen "tiltakspenger" (f.eks. nb: "tiltakspenger", en: "participation allowance").',
           validation: (Rule) => Rule.required(),
         }),
+        defineField({
+          name: 'arena',
+          title: 'Arena',
+          type: 'internationalizedArrayString',
+          description:
+            'Navn på meldekort som kommer fra "Arena" (f.eks. nb: "andre meldekort", en: "other employment status forms").',
+          validation: (Rule) => Rule.required(),
+        }),
       ],
     }),
     defineField({
